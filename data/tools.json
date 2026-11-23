@@ -219,6 +219,37 @@
     "free_alternatives": []
   },
   {
+    "name": "AgentMall",
+    "tagline": "Let your AI agent buy groceries",
+    "website": "https://getagentmall.com",
+    "categories": [
+      "agents"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "agentmall",
+    "logo_url": "https://logo.clearbit.com/getagentmall.com",
+    "free_alternatives": []
+  },
+  {
     "name": "AI",
     "tagline": "built browser games, collected in one place",
     "website": "https://playgroundarcade.com/",
@@ -1903,6 +1934,37 @@
     "free_alternatives": []
   },
   {
+    "name": "Drive around my village in 3D",
+    "tagline": "Drive around my village in 3D - AI tool",
+    "website": "https://cherwellvalleymotorclub.app",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "drive-around-my-village-in-3d",
+    "logo_url": "https://logo.clearbit.com/cherwellvalleymotorclub.app",
+    "free_alternatives": []
+  },
+  {
     "name": "Drop",
     "tagline": "A rootless Linux sandbox with gVisor support",
     "website": "https://droprun.sh/",
@@ -1978,7 +2040,9 @@
       "image",
       "search",
       "audio",
-      "productivity"
+      "productivity",
+      "video",
+      "embeddings"
     ],
     "tags": [
       "tts",
@@ -2027,7 +2091,8 @@
       "attention-mechanism",
       "educational",
       "ai-training",
-      "blackwell"
+      "blackwell",
+      "cryptocurrency"
     ],
     "pricing": {
       "has_free_tier": true,
@@ -2182,6 +2247,37 @@
     "status": "active",
     "id": "fakeipedia",
     "logo_url": "https://logo.clearbit.com/fakeipedia.org",
+    "free_alternatives": []
+  },
+  {
+    "name": "Fakemetrics.com",
+    "tagline": "\"build in public\" like a superstar",
+    "website": "https://fakemetrics.com/",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "fakemetricscom",
+    "logo_url": "https://logo.clearbit.com/fakemetrics.com",
     "free_alternatives": []
   },
   {
@@ -2348,6 +2444,37 @@
     "free_alternatives": [],
     "status": "active",
     "free_tier_verified_date": "2025-01-01"
+  },
+  {
+    "name": "Foolscap",
+    "tagline": "a writing app that reads your book and never writes for you",
+    "website": "https://foolscap.works/",
+    "categories": [
+      "productivity"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "foolscap",
+    "logo_url": "https://logo.clearbit.com/foolscap.works",
+    "free_alternatives": []
   },
   {
     "name": "Freehire, open",
@@ -3037,14 +3164,20 @@
     "logo_url": "https://logo.clearbit.com/huggingface.co",
     "categories": [
       "llm",
-      "speech"
+      "speech",
+      "audio",
+      "search"
     ],
     "tags": [
       "free",
       "open-source",
       "no-api-key",
       "hacker-news",
-      "new-launch"
+      "new-launch",
+      "github",
+      "audio-to-midi",
+      "automatic-music-transcription",
+      "deep-learning"
     ],
     "pricing": {
       "has_free_tier": true,
@@ -6627,6 +6760,37 @@
     "free_alternatives": []
   },
   {
+    "name": "Tinnitus frequency finder and audio notch tool",
+    "tagline": "Tinnitus frequency finder and audio notch tool - AI tool",
+    "website": "https://trynotched.com/find",
+    "categories": [
+      "audio"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "tinnitus-frequency-finder-and-audio-notch-tool",
+    "logo_url": "https://logo.clearbit.com/trynotched.com",
+    "free_alternatives": []
+  },
+  {
     "name": "TinyAIArena watch AI agents battle it out",
     "tagline": "TinyAIArena watch AI agents battle it out - AI tool",
     "website": "https://tinyaiarena.com/",
@@ -7110,6 +7274,37 @@
     "free_alternatives": []
   },
   {
+    "name": "Watch weight",
+    "tagline": "space programming in action with WebGPU",
+    "website": "https://tabbyml.github.io/weight-space-playground/",
+    "categories": [
+      "code"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "watch-weight",
+    "logo_url": "https://logo.clearbit.com/tabbyml.github.io",
+    "free_alternatives": []
+  },
+  {
     "name": "We built a multi",
     "tagline": "agent research hub. The waitlist is a reverse-CAPTCHA",
     "website": "https://enlidea.com",
@@ -7401,5 +7596,36 @@
     "free_alternatives": [],
     "status": "active",
     "free_tier_verified_date": "2025-01-01"
+  },
+  {
+    "name": "Zero C#",
+    "tagline": "C# without a runtime or GC",
+    "website": "https://onurgumus.github.io/zero-csharp/index.html",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "zero-c",
+    "logo_url": "https://logo.clearbit.com/onurgumus.github.io",
+    "free_alternatives": []
   }
 ]
