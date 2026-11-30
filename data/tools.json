@@ -680,6 +680,37 @@
     "free_alternatives": []
   },
   {
+    "name": "Archive95, an independent archive of the early web",
+    "tagline": "Archive95, an independent archive of the early web - AI tool",
+    "website": "https://archive95.net/",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "archive95-an-independent-archive-of-the-early-web",
+    "logo_url": "https://logo.clearbit.com/archive95.net",
+    "free_alternatives": []
+  },
+  {
     "id": "assemblyai",
     "name": "AssemblyAI",
     "tagline": "Speech-to-text API with transcription, summarization, and sentiment analysis",
@@ -1212,6 +1243,37 @@
     "free_alternatives": []
   },
   {
+    "name": "bouncemarket",
+    "tagline": "a live prediction market game for a bouncing ball",
+    "website": "https://bouncemarket.minhanhday.com/",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "bouncemarket",
+    "logo_url": "https://logo.clearbit.com/bouncemarket.minhanhday.com",
+    "free_alternatives": []
+  },
+  {
     "name": "BreezePDF",
     "tagline": "Free, in-browser PDF editor",
     "website": "https://breezepdf.com/?v=3",
@@ -1402,6 +1464,37 @@
     "status": "active",
     "id": "capsule",
     "logo_url": "https://logo.clearbit.com/withcapsule.app",
+    "free_alternatives": []
+  },
+  {
+    "name": "Carry",
+    "tagline": "Save every AI conversations as Markdown, in a folder you Own",
+    "website": "https://carry.md/",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "carry",
+    "logo_url": "https://logo.clearbit.com/carry.md",
     "free_alternatives": []
   },
   {
@@ -1934,6 +2027,37 @@
     "free_alternatives": []
   },
   {
+    "name": "DragDropMath",
+    "tagline": "Learn math by feel",
+    "website": "https://dragdropmath.com/",
+    "categories": [
+      "search"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "dragdropmath",
+    "logo_url": "https://logo.clearbit.com/dragdropmath.com",
+    "free_alternatives": []
+  },
+  {
     "name": "Drive around my village in 3D",
     "tagline": "Drive around my village in 3D - AI tool",
     "website": "https://cherwellvalleymotorclub.app",
@@ -2092,7 +2216,15 @@
       "educational",
       "ai-training",
       "blackwell",
-      "cryptocurrency"
+      "cryptocurrency",
+      "avx2",
+      "bare-metal",
+      "amd",
+      "computer-vision",
+      "agent-skills",
+      "ai-jobs",
+      "filesystem",
+      "llm"
     ],
     "pricing": {
       "has_free_tier": true,
@@ -2344,6 +2476,68 @@
     "status": "active",
     "id": "firenook",
     "logo_url": "https://logo.clearbit.com/firenook.dev",
+    "free_alternatives": []
+  },
+  {
+    "name": "Flat fee inference limited by speed, not tokens",
+    "tagline": "Flat fee inference limited by speed, not tokens - AI tool",
+    "website": "https://wideband.dev/app?promo=HACKERNEWS",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "flat-fee-inference-limited-by-speed-not-tokens",
+    "logo_url": "https://logo.clearbit.com/wideband.dev",
+    "free_alternatives": []
+  },
+  {
+    "name": "Fleetlayer",
+    "tagline": "Framework for running many AI agents on multiple machines",
+    "website": "https://fleetlayer.ai/",
+    "categories": [
+      "agents"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "fleetlayer",
+    "logo_url": "https://logo.clearbit.com/fleetlayer.ai",
     "free_alternatives": []
   },
   {
@@ -2666,6 +2860,37 @@
     "status": "active",
     "id": "get-together",
     "logo_url": "https://logo.clearbit.com/gettogether.dev",
+    "free_alternatives": []
+  },
+  {
+    "name": "gh",
+    "tagline": "stats – one self-hostable SVG card for a GitHub profile README",
+    "website": "https://gh-stats.com/",
+    "categories": [
+      "code"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "gh",
+    "logo_url": "https://logo.clearbit.com/gh-stats.com",
     "free_alternatives": []
   },
   {
@@ -3460,6 +3685,37 @@
     "free_alternatives": []
   },
   {
+    "name": "Keeping faces and features consistent across 24 AI",
+    "tagline": "driven comic pages",
+    "website": "https://joonoo.art/create-comic",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "keeping-faces-and-features-consistent-across-24-ai",
+    "logo_url": "https://logo.clearbit.com/joonoo.art",
+    "free_alternatives": []
+  },
+  {
     "name": "Kimi K3 In C",
     "tagline": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB o",
     "website": "https://medium.com/@fareedkhandev/building-kimi-k3-in-c-to-run-a-2-8t-model-on-consumer-hardware-a5792cbf3b59",
@@ -3858,6 +4114,37 @@
     "free_alternatives": []
   },
   {
+    "name": "Luciole Mono",
+    "tagline": "terminal font designed for legibility",
+    "website": "https://scriptor-pro.github.io/luciole-mono/",
+    "categories": [
+      "image"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "luciole-mono",
+    "logo_url": "https://logo.clearbit.com/scriptor-pro.github.io",
+    "free_alternatives": []
+  },
+  {
     "name": "MailAccess",
     "tagline": "the true Email OSINT framework",
     "website": "https://mailaccess.pro",
@@ -3917,6 +4204,37 @@
     "status": "active",
     "id": "markdown-viewer-and-editor",
     "logo_url": "https://logo.clearbit.com/kingsbridge-consultancy.com",
+    "free_alternatives": []
+  },
+  {
+    "name": "Mason",
+    "tagline": "A lightweight Postgres read-replica, built on columnar storage",
+    "website": "https://masondata.ai/",
+    "categories": [
+      "search"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "mason",
+    "logo_url": "https://logo.clearbit.com/masondata.ai",
     "free_alternatives": []
   },
   {
@@ -5465,6 +5783,37 @@
     "free_alternatives": []
   },
   {
+    "name": "Rchive",
+    "tagline": "Every drive I've owned since the 90s, searchable in one window",
+    "website": "https://www.rchive.computer/",
+    "categories": [
+      "search"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "rchive",
+    "logo_url": "https://logo.clearbit.com/www.rchive.computer",
+    "free_alternatives": []
+  },
+  {
     "name": "Rdltr",
     "tagline": "Inbox zero for your reading list",
     "website": "https://rdltr.app/",
@@ -5656,6 +6005,37 @@
     "status": "active",
     "id": "rhun-an-open",
     "logo_url": "https://logo.clearbit.com/rhun.app",
+    "free_alternatives": []
+  },
+  {
+    "name": "Ribbon Architect",
+    "tagline": "Endless ways to tie a gift ribbon",
+    "website": "https://ribbonarchitect.com",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "ribbon-architect",
+    "logo_url": "https://logo.clearbit.com/ribbonarchitect.com",
     "free_alternatives": []
   },
   {
@@ -6468,6 +6848,37 @@
     "free_alternatives": []
   },
   {
+    "name": "Synth Patch Hero",
+    "tagline": "Synth Patch Hero - AI tool",
+    "website": "https://swarkentin.github.io/synth-patch-hero/",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "synth-patch-hero",
+    "logo_url": "https://logo.clearbit.com/swarkentin.github.io",
+    "free_alternatives": []
+  },
+  {
     "name": "Syq",
     "tagline": "copy files between machines fast (better than rsync)",
     "website": "https://greaber.github.io/syq/",
@@ -7116,6 +7527,37 @@
     "free_alternatives": []
   },
   {
+    "name": "Venndetta, daily Venn diagram puzzles about real",
+    "tagline": "world data",
+    "website": "https://trost.co/venndetta/",
+    "categories": [
+      "llm"
+    ],
+    "tags": [
+      "hacker-news",
+      "new-launch"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": false,
+      "docs_url": null,
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "venndetta-daily-venn-diagram-puzzles-about-real",
+    "logo_url": "https://logo.clearbit.com/trost.co",
+    "free_alternatives": []
+  },
+  {
     "name": "Vertumnus",
     "tagline": "printable posters of farmers' market produce seasonality",
     "website": "https://vertumnus.fyi",
@@ -7144,6 +7586,42 @@
     "status": "active",
     "id": "vertumnus",
     "logo_url": "https://logo.clearbit.com/vertumnus.fyi",
+    "free_alternatives": []
+  },
+  {
+    "name": "Vidroutebench",
+    "tagline": "VidRouteBench: a benchmark for budgeted text-to-video routing across 16 model×co",
+    "website": "https://arxiv.org/abs/2611.28099",
+    "categories": [
+      "code",
+      "image",
+      "video"
+    ],
+    "tags": [
+      "open-source",
+      "github",
+      "benchmark",
+      "cold-start",
+      "cost-efficiency"
+    ],
+    "pricing": {
+      "has_free_tier": true,
+      "free_details": "Open source",
+      "paid_starts_at": null,
+      "pricing_url": null
+    },
+    "api": {
+      "available": true,
+      "docs_url": "https://github.com/dayuwang401/VidRouteBench/blob/main/README.md",
+      "key_url": null,
+      "base_url": null,
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": null
+    },
+    "status": "active",
+    "id": "vidroutebench",
+    "logo_url": "https://logo.clearbit.com/arxiv.org",
     "free_alternatives": []
   },
   {
