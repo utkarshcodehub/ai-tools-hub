@@ -1,4 +1,5 @@
 [
+  {"name": "LobbyClip", "tagline": "Turn two photos into a short duo AI video.", "website": "https://www.lobbyclip.com/", "categories": ["video"], "tags": ["photo-to-video", "duo-video", "paid"], "pricing": {"has_free_tier": false, "free_details": "Free photo-layout preview only; eligible Google users may get one conditional short video trial, not an ongoing free generation tier.", "paid_starts_at": "$4.99 per 480p video; $8.99 per 720p video, no subscription", "pricing_url": "https://www.lobbyclip.com/pricing"}, "api": {"available": false, "docs_url": null, "key_url": null, "base_url": null, "rate_limits": null, "env_var_name": null, "auth_method": null}, "status": "active", "id": "lobbyclip", "logo_url": null, "free_alternatives": []},
   {
     "name": "1",
     "tagline": "Bit Bonsai, the First Commercially Viable 1-Bit LLMs",
