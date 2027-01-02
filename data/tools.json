@@ -3113,6 +3113,39 @@
     "free_alternatives": []
   },
   {
+    "id": "genplenty",
+    "name": "GenPlenty",
+    "tagline": "Make a still image and animate it with a motion prompt",
+    "website": "https://genplenty.com/",
+    "logo_url": "https://raw.githubusercontent.com/CreativeValue/genplenty-mcp/main/assets/genplenty.svg",
+    "categories": [
+      "image",
+      "video"
+    ],
+    "tags": [
+      "image-to-video",
+      "product-photography",
+      "mcp"
+    ],
+    "pricing": {
+      "has_free_tier": false,
+      "free_details": null,
+      "paid_starts_at": "$16/mo billed monthly",
+      "pricing_url": "https://genplenty.com/pricing"
+    },
+    "api": {
+      "available": true,
+      "docs_url": "https://github.com/CreativeValue/genplenty-mcp",
+      "key_url": null,
+      "base_url": "https://genplenty.com/api/mcp",
+      "rate_limits": null,
+      "env_var_name": null,
+      "auth_method": "MCP over Streamable HTTP, OAuth with PKCE"
+    },
+    "free_alternatives": [],
+    "status": "active"
+  },
+  {
     "name": "GET Together",
     "tagline": "A social network where you don't need POST to Post",
     "website": "https://gettogether.dev",
